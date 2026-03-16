@@ -1,0 +1,38 @@
+{
+  "name": "crud-operations-playwright-tests",
+  "version": "1.0.0",
+  "description": "Playwright UI Test Automation for CRUD Operations Application",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:ui": "npx playwright test --ui",
+    "test:headed": "npx playwright test --headed",
+    "test:debug": "npx playwright test --debug",
+    "test:chromium": "npx playwright test --project=chromium",
+    "test:firefox": "npx playwright test --project=firefox",
+    "test:webkit": "npx playwright test --project=webkit",
+    "test:mobile": "npx playwright test --project='Mobile Chrome' --project='Mobile Safari'",
+    "test:person": "npx playwright test tests/ui/person/",
+    "test:create": "npx playwright test --grep @create",
+    "test:regression": "npx playwright test --grep @regression",
+    "report": "npx playwright show-report",
+    "codegen": "npx playwright codegen http://localhost:3003"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.41.0",
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "playwright",
+    "testing",
+    "automation",
+    "e2e",
+    "ui-testing",
+    "crud"
+  ],
+  "author": "UI Test Automation",
+  "license": "MIT"
+}
